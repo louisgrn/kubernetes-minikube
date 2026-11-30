@@ -109,7 +109,7 @@ kubectl get nodes
 kubectl create deployment myservice --image=louisgrn/myservice:1
 ```
 
-The image used comes from the Docker hub: https://hub.docker.com/r/efrei/myservice/tags
+The image used comes from the Docker hub: https://hub.docker.com/r/louisgrn/myservice/tags
 
 But you can use your own image instead.
 
